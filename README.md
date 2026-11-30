@@ -2,6 +2,9 @@
 
 This container allows you to use the [Firefox](https://www.mozilla.org/en-US/firefox/new/) web browser trough another web browser using KasmVNC. Firefox is a free web browser backed by Mozilla, a non-profit dedicated to internet health and privacy.
 
+> [!NOTE]
+> This project has been archived. It will no longer receive new updates or image rebuilds. If you want to keep using the browser, migrate to the [Selkies-based version](https://github.com/linuxserver/docker-firefox).
+
 ![firefox](.github/preview.png)
 
 ## Setup
